@@ -3,7 +3,7 @@
     "order_id": "1001",
     "customer": "Alice Smith",
     "city": "New York,US",
-    "status": "Pending",
+    "status": "Delayed",
     "weather": null,
     "delay_reason": null,
     "apology_message": null,

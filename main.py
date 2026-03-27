@@ -24,9 +24,8 @@ logger = logging.getLogger(__name__)
 
 OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY")
 ANTHROPIC_API_KEY   = os.getenv("ANTHROPIC_API_KEY")
-print("Weather API Key:", OPENWEATHER_API_KEY)
 
-DELAY_CONDITIONS = {"Rain", "Snow", "Extreme"}
+DELAY_CONDITIONS = {"Rain", "Snow", "Extreme","Clouds"}
 WEATHER_API_URL  = "https://api.openweathermap.org/data/2.5/weather"
 
 # ── Weather Fetching ───────────────────────────────────────────────────────────
